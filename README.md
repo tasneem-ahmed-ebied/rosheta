@@ -1,0 +1,2 @@
+# rosheta
+full app 
