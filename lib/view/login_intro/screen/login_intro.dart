@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:rosheta/core/color_manager.dart';
 import 'package:rosheta/core/route_manager.dart';
 import 'package:rosheta/core/utils.dart';
 
@@ -15,6 +16,7 @@ class LoginIntroPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: ColorManager.white,
       body: Padding(
         padding: EdgeInsets.symmetric(horizontal: PaddingManager.p30),
         child: Column(
@@ -22,7 +24,7 @@ class LoginIntroPage extends StatelessWidget {
           children: [
             const LogoSection(),
 
-            SizedBox(height: HeightManager.h30),
+            SizedBox(height: HeightManager.h61),
 
             const IntroTextSection(),
 

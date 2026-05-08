@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 class ColorManager{
   ColorManager._();
-  static const Color primary = Color(0xff199A8E);
+  static const Color primary = Color(0xff2FAEC3);
   static const Color grey = Color(0xff717784);
   static const Color lightPrimary = Color(0xff84DCEA);
   static const Color white = Color(0xffFFFFFF);

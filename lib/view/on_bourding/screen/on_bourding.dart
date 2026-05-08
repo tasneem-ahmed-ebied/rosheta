@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:rosheta/core/assets_manager.dart';
+import 'package:rosheta/core/color_manager.dart';
 import 'package:rosheta/core/utils.dart';
 
 import '../../../controller/onbourding_controller.dart';
@@ -42,10 +43,11 @@ class _OnboardingPageState extends State<OnboardingPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: ColorManager.white,
       body: Column(
         children: [
 
-           SizedBox(height: HeightManager.h40),
+           SizedBox(height: HeightManager.h30),
 
           SkipButton(
             onTap: () => controller.skip(context),
@@ -82,7 +84,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
             },
           ),
 
-           SizedBox(height: HeightManager.h30),
+           SizedBox(height: HeightManager.h55),
         ],
       ),
     );

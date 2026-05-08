@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:rosheta/view/choose_page/screen/choose_page.dart';
 import 'package:rosheta/view/on_bourding/screen/on_bourding.dart';
 import 'package:rosheta/view/sign_up/screen/sign_up.dart';
 
@@ -25,8 +26,8 @@ class RoutesManager {
       screen = const Login();
     } else if (name == RouteName.signUp.routeName) {
       screen = const SignUp();
-    } else if (name == RouteName.homePage.routeName) {
-      screen = const HomePage();
+    } else if (name == RouteName.choose.routeName) {
+      screen = const ChoosePage();
     } else if (name == RouteName.homePage.routeName) {
       screen = const HomePage();
     } else if (name == RouteName.detailsPage.routeName) {
@@ -46,6 +47,7 @@ enum RouteName {
   splach("/"),
   onbourding("/onbourding"),
   loginIntro("/loginIntro"),
+  choose("/choose"),
   login("/login"),
   signUp("/signUp"),
   homePage("/homePage"),
